@@ -13,10 +13,10 @@ Production-grade, zero-bloat **Go** modules and **Laravel Go** adapters for micr
 
 | Repository | Import Path | Status | Description |
 | --- | --- | --- | --- |
-| [vesforge/outbox](https://github.com/vesforge/outbox) | `github.com/vesforge/outbox` | Active (`v0.1.0` scaffold) | Transactional Outbox, Inbox deduplication & HTTP Idempotency middleware with embedded Postgres/MySQL migrations |
-| `vesforge/fsm` | `github.com/vesforge/fsm` | Planned | Type-safe Finite State Machine with optimistic locking and transition audit logs for order & logistics lifecycles |
-| `vesforge/webhooks` | `github.com/vesforge/webhooks` | Planned | Inbound signature verification & outbound reliable webhook delivery with retries and DLQ |
-| `vesforge/resilience` | `github.com/vesforge/resilience` | Planned | Circuit breaker, bulkhead, adaptive retry & timeout budgets for `net/http` clients |
+| [vesforge/outbox](https://github.com/vesforge/outbox) | `github.com/vesforge/outbox` | Active (pre-release) | Transactional Outbox, Inbox deduplication & HTTP Idempotency middleware with Postgres/MySQL stores, NATS JetStream driver & Laravel Go adapter |
+| [vesforge/fsm](https://github.com/vesforge/fsm) | `github.com/vesforge/fsm` | Active (pre-release) | Stateless generic Finite State Machine with graph validation, optimistic locking, transition audit logs, Mermaid/DOT export & Laravel Go adapter |
+| [vesforge/webhooks](https://github.com/vesforge/webhooks) | `github.com/vesforge/webhooks` | Active (pre-release) | Inbound signature verification (Standard Webhooks v1, Stripe, GitHub, Shopify) & SSRF-hardened outbound delivery with retries, DLQ, circuit breaker & Laravel Go adapter |
+| [vesforge/resilience](https://github.com/vesforge/resilience) | `github.com/vesforge/resilience` | Active (pre-release) | Circuit breaker, bulkhead, adaptive retry & budget, Google SRE throttling, timeout budgets, hedged requests, composable `net/http.RoundTripper` & Laravel Go adapter |
 
 ## Quick Example (`vesforge/outbox`)
 
