@@ -7,7 +7,7 @@ Production-grade, zero-bloat **Go** modules and **Laravel Go** adapters for micr
 - **Pure Go Core**: Root modules target Go 1.23+ with zero external dependencies — standard library only (`net/http`, `context`, `database/sql`).
 - **Thin Framework Adapters**: Integrations with [Laravel Go](https://go.laravel.com) (`go.laravel.com v0.7.0`, Go 1.27+) live in isolated `*/laravel` sub-modules so plain Go services never pull framework dependencies.
 - **Multi-Module Broker Drivers**: Heavy broker SDKs (NATS JetStream today; Kafka and RabbitMQ planned) live in independent `drivers/*` sub-modules so you only download what you use.
-- **Concurrency & Crash-Safety First**: Built around explicit leases, `FOR UPDATE SKIP LOCKED` polling, fencing tokens, deterministic deduplication, exponential backoff with jitter, dead-letter queues, dial-time SSRF protection, and `-race`-tested middleware.
+- **Concurrency & Crash-Safety First**: Built around explicit leases, `FOR UPDATE SKIP LOCKED` polling, fencing tokens, deterministic deduplication, exponential backoff with jitter, dead-letter queues, request- and dial-time SSRF protection, and `-race`-tested middleware.
 
 ## Modules
 
